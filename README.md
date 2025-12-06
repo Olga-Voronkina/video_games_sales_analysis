@@ -23,7 +23,7 @@ Detailed exploration of sales trends by year, platforms, regions, genres, global
 ## Install
 
 1. Git clone:
-   https://github.com/OlgaVoronkina/video_games_sales_analysis.git
+   https://github.com/Olga-Voronkina/video_games_sales_analysis.git
 
 2. Go to project folder:
    cd Project
